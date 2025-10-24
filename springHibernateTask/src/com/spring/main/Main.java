@@ -10,11 +10,19 @@ import com.hibernate.modelTask2.Doctor;
 import com.hibernate.modelTask2.DoctorDetails;
 import com.hibernate.modelTask2.Hospital;
 import com.hibernate.modelTask2.Patient;
+import com.hibernate.modelTask3.Author_1;
+import com.hibernate.modelTask3.Book_1;
+import com.hibernate.modelTask3.Car;
 import com.hibernate.modelTask3.Customer_1;
 import com.hibernate.modelTask3.Department_2;
+import com.hibernate.modelTask3.Driver;
 import com.hibernate.modelTask3.Employee_2;
+import com.hibernate.modelTask3.Hotel;
 import com.hibernate.modelTask3.Order_1;
 import com.hibernate.modelTask3.Passport;
+import com.hibernate.modelTask3.Room;
+import com.hibernate.modelTask3.Subject;
+import com.hibernate.modelTask3.Teacher;
 import com.hibernate.modelTask3.User_1;
 
 public class Main {
@@ -33,7 +41,15 @@ public class Main {
 				.addAnnotatedClass(Employee_2.class)
 				.addAnnotatedClass(Department_2.class)
 				.addAnnotatedClass(Order_1.class)
-				.addAnnotatedClass(Customer_1.class);
+				.addAnnotatedClass(Customer_1.class)
+				.addAnnotatedClass(Author_1.class)
+				.addAnnotatedClass(Book_1.class)
+				.addAnnotatedClass(Teacher.class)
+				.addAnnotatedClass(Subject.class)
+				.addAnnotatedClass(Room.class)
+				.addAnnotatedClass(Hotel.class)
+				.addAnnotatedClass(Car.class)
+				.addAnnotatedClass(Driver.class);
 			     
 			       
 			  SessionFactory factory = configuration.buildSessionFactory();	
